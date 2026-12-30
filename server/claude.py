@@ -5,7 +5,7 @@ import anthropic
 import ocr
 
 ENV = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".env")
-MODEL = "claude-opus-5-6"
+MODEL = "claude-haiku-5-5"
 log = logging.getLogger("lens.claude")
 
 ASK = {
