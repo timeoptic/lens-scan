@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>สแกนเลนส์</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="top">
+    <strong>สแกนเลนส์</strong>
+    <nav>
+      <a href="/" aria-current="page">สแกน</a>
+      <a href="/database">ฐานข้อมูล</a>
+    </nav>
+    <button id="phoneBtn" class="link" hidden>ใช้กับมือถือ</button>
+  </header>
+
+  <main>
+    <div id="message" role="status" aria-live="polite"></div>
+
+    <section id="start" class="start">
+      <button id="shoot" class="shoot">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.6"/></svg>
+        <span id="shootText">ถ่ายรูปซองเลนส์</span>
+        <small id="shootHint">ถ่ายด้านหน้าซอง ให้ตัวหนังสือชัด</small>
+      </button>
+      <button id="album" class="btn">เลือกจากอัลบั้ม</button>
+      <label class="auto"><input type="checkbox" id="auto"> บันทึกให้เองเมื่อ AI มั่นใจทุกช่อง</label>
+      <div id="recent" hidden>
+        <h2>บันทึกล่าสุด</h2>
+        <ul id="recentList"></ul>
+      </div>
+    </section>
+
+    <section id="busy" class="busy" hidden>
+      <div class="spinner"></div>
+      <p id="busyText"></p>
+    </section>
+
+    <section id="review" class="review" hidden>
+      <div>
+        <button id="retake" class="retake" aria-label="ถ่ายใหม่">
+          <img id="photo" alt="รูปซองเลนส์ที่ถ่าย">
+          <span>แตะรูปเพื่อถ่ายใหม่</span>
+        </button>
+      </div>
+      <div>
+        <p id="summary" class="summary" role="status"></p>
+        <p id="aiNote" class="hint" hidden></p>
+        <div id="form"></div>
+      </div>
+      <div class="savebar">
+        <p id="stock"></p>
+        <div>
+          <button id="cancel" class="btn">ยกเลิก</button>
+          <button id="save" class="btn primary">บันทึก</button>
+        </div>
+      </div>
+    </section>
+
+    <input type="file" id="cameraFile" accept="image/*" capture="environment" hidden>
+    <input type="file" id="albumFile" accept="image/*,.heic,.heif" multiple hidden>
+    <input type="file" id="retakeFile" accept="image/*,.heic,.heif" hidden>
+  </main>
+
+  <dialog id="phone" class="sheet small">
+    <h2>ใช้กับมือถือ</h2>
+    <img id="qr" alt="QR สำหรับเปิดบนมือถือ">
+    <p>ต่อ Wi-Fi วงเดียวกับคอมเครื่องนี้ แล้วสแกน QR</p>
+    <p class="hint">ถ้าเปิดไม่ขึ้น ให้รัน allow-phone.bat บนคอมหนึ่งครั้ง</p>
+    <button class="btn" data-close>ปิด</button>
+  </dialog>
+
+  <script type="module" src="/js/scan.js"></script>
+</body>
+</html>

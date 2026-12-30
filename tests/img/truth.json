@@ -1,0 +1,368 @@
+{
+ "L00_colon_1.jpg": {
+  "model": "Essilor Varilux Comfort",
+  "index": "1.56",
+  "coating": "Photo Grey",
+  "sph": "-1.50",
+  "dia": "70/28",
+  "lot": "2215279",
+  "barcode": "8858818365536",
+  "add": "+3.00"
+ },
+ "L01_colon_1.jpg": {
+  "model": "Nikon Presio Power",
+  "index": "1.74",
+  "coating": "Blue Control",
+  "sph": "+1.00",
+  "dia": "65/70",
+  "lot": "7655194",
+  "barcode": "8850532461198",
+  "cyl": "-2.25",
+  "axis": "12"
+ },
+ "L02_table_2.jpg": {
+  "model": "ZEISS SmartLife",
+  "coating": "Blue Control",
+  "sph": "+1.75",
+  "dia": "65",
+  "lot": "9328453",
+  "barcode": "8857305739096",
+  "add": "+2.75"
+ },
+ "L03_table_0.jpg": {
+  "model": "ZEISS SmartLife",
+  "coating": "Blue Control",
+  "sph": "+0.00",
+  "dia": "75",
+  "lot": "3767604",
+  "barcode": "8858129738876",
+  "cyl": "-1.50",
+  "axis": "39",
+  "add": "+2.50"
+ },
+ "L04_colon_1.jpg": {
+  "model": "TOG Freeform HD",
+  "index": "1.50",
+  "coating": "Crizal Sapphire",
+  "sph": "-0.50",
+  "dia": "70/28",
+  "lot": "2017864",
+  "barcode": "8857850763553"
+ },
+ "L05_colon_2.jpg": {
+  "model": "Rodenstock Impression",
+  "index": "1.50",
+  "coating": "HMC",
+  "sph": "+4.25",
+  "dia": "70",
+  "lot": "3169968",
+  "barcode": "8857928116410",
+  "cyl": "-2.25",
+  "axis": "102",
+  "add": "+2.25"
+ },
+ "L06_table_0.jpg": {
+  "model": "HOYA Hilux 1.60",
+  "coating": "HMC",
+  "sph": "-5.75",
+  "dia": "65",
+  "lot": "4914729",
+  "barcode": "8850129526156",
+  "add": "+2.50"
+ },
+ "L07_table_1.jpg": {
+  "model": "Rodenstock Impression",
+  "coating": "Photo Grey",
+  "sph": "-1.75",
+  "dia": "75",
+  "lot": "7612236",
+  "barcode": "8851111721078",
+  "cyl": "-0.25",
+  "axis": "163"
+ },
+ "L08_colon_2.jpg": {
+  "model": "Shamir Autograph III",
+  "index": "1.56",
+  "coating": "Photo Grey",
+  "sph": "-5.75",
+  "dia": "70",
+  "lot": "6828229",
+  "barcode": "8856466923559",
+  "add": "+2.00"
+ },
+ "L09_colon_0.jpg": {
+  "model": "ZEISS SmartLife",
+  "index": "1.60",
+  "coating": "HMC",
+  "sph": "+3.00",
+  "dia": "65/70",
+  "lot": "1453697",
+  "barcode": "8858140498025",
+  "cyl": "-1.75",
+  "axis": "165",
+  "add": "+1.00"
+ },
+ "L10_table_1.jpg": {
+  "model": "TOG Freeform HD",
+  "coating": "Photo Grey",
+  "sph": "+3.75",
+  "dia": "65",
+  "lot": "4354067",
+  "barcode": "8855558103503"
+ },
+ "L11_table_2.jpg": {
+  "model": "Essilor Varilux Comfort",
+  "coating": "HMC",
+  "sph": "-6.50",
+  "dia": "65",
+  "lot": "8886633",
+  "barcode": "8852112116399",
+  "cyl": "-1.50",
+  "axis": "53",
+  "add": "+2.50"
+ },
+ "L12_colon_0.jpg": {
+  "model": "Rodenstock Impression",
+  "index": "1.60",
+  "coating": "Blue Control",
+  "sph": "+4.75",
+  "dia": "75",
+  "lot": "8770544",
+  "barcode": "8854309858112",
+  "add": "+3.50"
+ },
+ "L13_colon_1.jpg": {
+  "model": "HOYA Hilux 1.60",
+  "index": "1.74",
+  "coating": "HMC",
+  "sph": "-7.75",
+  "dia": "70/28",
+  "lot": "2724228",
+  "barcode": "8855654120947",
+  "cyl": "-3.00",
+  "axis": "112"
+ },
+ "L14_table_2.jpg": {
+  "model": "Nikon Presio Power",
+  "coating": "Photo Grey",
+  "sph": "+2.50",
+  "dia": "65/70",
+  "lot": "9669808",
+  "barcode": "8854516461662",
+  "add": "+2.75"
+ },
+ "L15_table_0.jpg": {
+  "model": "ZEISS SmartLife",
+  "coating": "Photo Grey",
+  "sph": "+4.50",
+  "dia": "70/28",
+  "lot": "1953324",
+  "barcode": "8852668187508",
+  "cyl": "-2.50",
+  "axis": "71",
+  "add": "+0.75"
+ },
+ "L16_colon_1.jpg": {
+  "model": "ZEISS SmartLife",
+  "index": "1.74",
+  "coating": "Photo Grey",
+  "sph": "+0.00",
+  "dia": "65",
+  "lot": "9778001",
+  "barcode": "8859411728056"
+ },
+ "L17_colon_2.jpg": {
+  "model": "Shamir Autograph III",
+  "index": "1.56",
+  "coating": "Crizal Sapphire",
+  "sph": "+4.50",
+  "dia": "70/28",
+  "lot": "3591184",
+  "barcode": "8857689278679",
+  "cyl": "-1.25",
+  "axis": "37",
+  "add": "+1.75"
+ },
+ "L18_table_0.jpg": {
+  "model": "Essilor Varilux Comfort",
+  "coating": "Blue Control",
+  "sph": "+3.50",
+  "dia": "70",
+  "lot": "1326869",
+  "barcode": "8853629029219",
+  "add": "+2.75"
+ },
+ "L19_table_1.jpg": {
+  "model": "Essilor Varilux Comfort",
+  "coating": "Blue Control",
+  "sph": "+4.25",
+  "dia": "65",
+  "lot": "5537332",
+  "barcode": "8858115088886",
+  "cyl": "-3.00",
+  "axis": "109"
+ },
+ "L20_colon_2.jpg": {
+  "model": "Rodenstock Impression",
+  "index": "1.50",
+  "coating": "Crizal Sapphire",
+  "sph": "-7.75",
+  "dia": "70/28",
+  "lot": "5371335",
+  "barcode": "8850899178500",
+  "add": "+3.00"
+ },
+ "L21_colon_0.jpg": {
+  "model": "Essilor Varilux Comfort",
+  "index": "1.50",
+  "coating": "HMC",
+  "sph": "-5.00",
+  "dia": "70",
+  "lot": "6117141",
+  "barcode": "8855702490794",
+  "cyl": "-2.50",
+  "axis": "75",
+  "add": "+2.50"
+ },
+ "L22_table_1.jpg": {
+  "model": "Shamir Autograph III",
+  "coating": "Photo Grey",
+  "sph": "+0.50",
+  "dia": "75",
+  "lot": "9500779",
+  "barcode": "8853304795286"
+ },
+ "L23_table_2.jpg": {
+  "model": "Nikon Presio Power",
+  "coating": "Photo Grey",
+  "sph": "-5.50",
+  "dia": "70/28",
+  "lot": "2417420",
+  "barcode": "8857142827765",
+  "cyl": "-1.00",
+  "axis": "130",
+  "add": "+3.25"
+ },
+ "L24_colon_0.jpg": {
+  "model": "HOYA Hilux 1.60",
+  "index": "1.60",
+  "coating": "HMC",
+  "sph": "-8.00",
+  "dia": "70",
+  "lot": "7402632",
+  "barcode": "8850900768027",
+  "add": "+2.50"
+ },
+ "L25_colon_1.jpg": {
+  "model": "Shamir Autograph III",
+  "index": "1.74",
+  "coating": "HMC",
+  "sph": "+2.50",
+  "dia": "65/70",
+  "lot": "7535001",
+  "barcode": "8858206730588",
+  "cyl": "-1.50",
+  "axis": "127"
+ },
+ "L26_table_2.jpg": {
+  "model": "TOG Freeform HD",
+  "coating": "Blue Control",
+  "sph": "+5.00",
+  "dia": "65/70",
+  "lot": "4857765",
+  "barcode": "8850913665276",
+  "add": "+0.75"
+ },
+ "L27_table_0.jpg": {
+  "model": "ZEISS SmartLife",
+  "coating": "Blue Control",
+  "sph": "+3.75",
+  "dia": "75",
+  "lot": "5231105",
+  "barcode": "8858688920552",
+  "cyl": "-3.50",
+  "axis": "68",
+  "add": "+1.50"
+ },
+ "L28_colon_1.jpg": {
+  "model": "Shamir Autograph III",
+  "index": "1.74",
+  "coating": "HMC",
+  "sph": "-2.75",
+  "dia": "70",
+  "lot": "6107272",
+  "barcode": "8856669555427"
+ },
+ "L29_colon_2.jpg": {
+  "model": "TOG Freeform HD",
+  "index": "1.50",
+  "coating": "HMC",
+  "sph": "-3.25",
+  "dia": "70/28",
+  "lot": "8934703",
+  "barcode": "8850187952683",
+  "cyl": "-1.75",
+  "axis": "118",
+  "add": "+1.00"
+ },
+ "L30_table_0.jpg": {
+  "model": "Essilor Varilux Comfort",
+  "coating": "Crizal Sapphire",
+  "sph": "-4.50",
+  "dia": "75",
+  "lot": "9156086",
+  "barcode": "8854231407365",
+  "add": "+0.75"
+ },
+ "L31_table_1.jpg": {
+  "model": "TOG Freeform HD",
+  "coating": "Blue Control",
+  "sph": "-5.00",
+  "dia": "70/28",
+  "lot": "5862590",
+  "barcode": "8852718845457",
+  "cyl": "-1.25",
+  "axis": "17"
+ },
+ "L32_colon_2.jpg": {
+  "model": "HOYA Hilux 1.60",
+  "index": "1.60",
+  "coating": "Photo Grey",
+  "sph": "+0.00",
+  "dia": "70",
+  "lot": "4185138",
+  "barcode": "8858301996148",
+  "add": "+2.00"
+ },
+ "L33_colon_0.jpg": {
+  "model": "Nikon Presio Power",
+  "index": "1.60",
+  "coating": "Photo Grey",
+  "sph": "-7.25",
+  "dia": "65/70",
+  "lot": "3135929",
+  "barcode": "8851833551625",
+  "cyl": "-0.25",
+  "axis": "107",
+  "add": "+2.00"
+ },
+ "L34_table_1.jpg": {
+  "model": "HOYA Hilux 1.60",
+  "coating": "Photo Grey",
+  "sph": "+0.75",
+  "dia": "65",
+  "lot": "8599845",
+  "barcode": "8859730886123"
+ },
+ "L35_table_2.jpg": {
+  "model": "Shamir Autograph III",
+  "coating": "Photo Grey",
+  "sph": "-1.50",
+  "dia": "65/70",
+  "lot": "4523298",
+  "barcode": "8854046565885",
+  "cyl": "-2.00",
+  "axis": "87",
+  "add": "+0.75"
+ }
+}

@@ -1,0 +1,15 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# runtime data
+/data/
+
+# real photos (contain GPS)
+/tests/real/

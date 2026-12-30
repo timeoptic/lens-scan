@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ฐานข้อมูลเลนส์</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="top">
+    <strong>สแกนเลนส์</strong>
+    <nav>
+      <a href="/">สแกน</a>
+      <a href="/database" aria-current="page">ฐานข้อมูล</a>
+    </nav>
+  </header>
+
+  <main class="wide">
+    <div id="message" role="status" aria-live="polite"></div>
+
+    <section id="check" class="check" aria-label="ผลตรวจฐานข้อมูล">
+      <div>
+        <p id="checkTitle" class="check-title">กำลังตรวจข้อมูล</p>
+        <p id="checkText" class="hint"></p>
+      </div>
+      <button id="recheck" class="btn">ตรวจอีกครั้ง</button>
+      <div id="problems" hidden></div>
+    </section>
+
+    <div class="tools">
+      <input id="search" type="search" placeholder="ค้นหารุ่น แบรนด์ หรือค่าสายตา" aria-label="ค้นหา">
+      <select id="brand" aria-label="กรองตามแบรนด์"></select>
+      <button id="onlyWarn" class="btn" aria-pressed="false" hidden></button>
+      <a class="btn primary" href="/excel">ดาวน์โหลด Excel</a>
+    </div>
+    <p id="count" class="hint"></p>
+    <div id="bulk" class="bulk" hidden>
+      <label><input type="checkbox" id="pickAll"> <span id="pickAllText">เลือกทั้งหมด</span></label>
+      <button id="clearPicked" class="btn danger" disabled>ลบที่เลือก</button>
+      <button id="clearAll" class="btn danger">ล้างข้อมูลทั้งหมด</button>
+    </div>
+    <div id="table" class="table"></div>
+
+    <details class="files" id="files" hidden>
+      <summary>ที่เก็บไฟล์</summary>
+      <p>Excel: <span id="xlsxPath"></span></p>
+      <p>ฐานข้อมูล SQLite: <span id="dbPath"></span> <a href="/database-file">ดาวน์โหลดสำเนา</a></p>
+    </details>
+  </main>
+
+  <dialog id="editor" class="sheet">
+    <h2 id="editorTitle"></h2>
+    <div id="editorMessage" role="alert"></div>
+    <div class="review">
+      <div class="photo"><button id="photoBtn" aria-label="ดูรูปขนาดใหญ่"><img id="photo" alt="รูปซองเลนส์"></button></div>
+      <div id="form"></div>
+    </div>
+    <div class="actions">
+      <button id="remove" class="btn danger">ลบรายการ</button>
+      <button class="btn" data-close>ยกเลิก</button>
+      <button id="save" class="btn primary">บันทึก</button>
+    </div>
+  </dialog>
+  <dialog id="ask" class="sheet ask" aria-labelledby="askTitle" aria-describedby="askText">
+    <h2 id="askTitle"></h2>
+    <p id="askText"></p>
+    <ul id="askList"></ul>
+    <p id="askNote" class="hint"></p>
+    <div class="actions">
+      <button id="askNo" class="btn" autofocus>ยกเลิก</button>
+      <button id="askYes" class="btn delete"></button>
+    </div>
+  </dialog>
+  <dialog id="zoom" class="zoom"><img alt="รูปขนาดใหญ่"></dialog>
+
+  <script type="module" src="/js/database.js"></script>
+</body>
+</html>
